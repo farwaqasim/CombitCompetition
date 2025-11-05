@@ -1,7 +1,9 @@
-# Laiba Zaib, Farwa Qasim
+# Laiba Zaib, Farwa Qasim (sp23-bse-057, sp23-bse-063)
 # Study Circle – Study Group Finder Platform
 
 A React + Supabase implementation of the competition brief. This repo contains a client-only app that uses Supabase for authentication and database.
+Study Circle is a web-based platform that helps students create, discover, and join study groups for different courses.  
+It enables collaboration, group sessions, and schedule matching to improve academic success.
 
 ## Quick start
 
@@ -51,5 +53,6 @@ Run `supabase/schema.sql` contents in the SQL editor of your Supabase project. I
 - alice@example.com / Passw0rd!
 - bob@example.com / Passw0rd!
 - charlie@example.com / Passw0rd!
+
 
 
